@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- <button onclick="goToStudyTime()">Study Time</button> -->
+
+
+
+<nav class="navbar">
+    <div class="logo">Smart Planner</div>
+    <div class="nav-links">
+        <a href="index.html">Planner</a>
+        <a href="studytime.html">Study Time</a>
+        <a href="#" onclick="logout()">Logout</a>
+        
+
+    </div>
+</nav>
+<div class="top-right-section">
+    <div id="dateTimeBox"></div>
+    
+<div class="Study_Music">
+<select id="musicSelect">
+    <option value="">Select Music</option>
+    <option value="music/lofi1.mp3">Peaceful Lofi 1</option>
+    <option value="music/lofi2.mp3">Calm Focus 2</option>
+    <option value="music/lofi3.mp3">Deep Study 3</option>
+    <option value="music/lofi4.mp3">Rain Lofi 4</option>
+    <option value="music/lofi5.mp3">Night Chill 5</option>
+</select>
+
+<br><br>
+
+<button id="playBtn" >▶</button>
+
+<span id="musicTime">00:00 / 00:00</span>
+
+<br><br>
+
+<audio id="audioPlayer"></audio>
+
+
+
+</div>
+</div>
+
+    <h1>Smart Study Planner</h1>
+
+    <div class="container">
+        <input type="text" id="subject" placeholder="Enter Subject">
+        <input type="date" id="examDate">
+        <button onclick="addSubject()">Add Subject</button>
+        <br><br>
+        <input type="number" id="studyHours" placeholder="Daily Study Hours">
+<button onclick="generateSchedule()">Generate Schedule</button>
+
+    </div>
+
+
+    
+    <h2>Study Timer</h2>
+
+<select id="currentSubject">
+</select>
+
+<div class="timer-box">
+    <h3 id="timer">00:00:00</h3>
+    <button onclick="startTimer()">Start</button>
+    <button onclick="stopTimer()">Stop</button>
+</div>
+
+<h2>Study Plan</h2>
+
+
+
+
+
+
+
+
+    <ul id="subjectList"></ul>
+
+    <script src="script.js"></script>
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
